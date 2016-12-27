@@ -1,6 +1,6 @@
 
 - Download the file and place into your Sourcemods folder often located here:
-	"C:\Program Files (x86)\Steam\steamapps\sourcemods"
+	`C:\Program Files (x86)\Steam\steamapps\sourcemods`
 it must be on the same disk as Steam, or it won't work!
 	
 - Restart Steam (Exit it completely)
